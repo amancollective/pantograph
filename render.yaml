@@ -1,0 +1,27 @@
+# Lets "Deploy to Render" set up Pantograph in a few clicks. Screenshots and code are kept on a
+# disk, which needs one of Render's paid plans.
+services:
+  - type: web
+    name: pantograph
+    runtime: node
+    plan: starter
+    buildCommand: echo "Nothing to build"
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    disk:
+      name: pantograph-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PANTOGRAPH_PASSWORD
+        generateValue: true
+      - key: PANTOGRAPH_SECRET
+        generateValue: true
+      - key: PANTOGRAPH_DATA_DIR
+        value: /var/data
+      - key: PANTOGRAPH_TRUST_PROXY
+        value: "1"
+      - key: PANTOGRAPH_AI_KEY
+        sync: false

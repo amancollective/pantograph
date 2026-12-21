@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#0B1020">
+<title>Pantograph</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="demo-bar" id="demo-bar" hidden>Demo with three example screens. Nothing is sent to an AI, and changes stay in this tab. <a href="../">About Pantograph</a></div>
+
+<section id="login" class="login" hidden>
+  <img src="../logo.svg" alt="Pantograph" width="220" height="48">
+  <form id="login-form">
+    <label>Password <input type="password" id="login-password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Sign in</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+</section>
+
+<div id="shell" class="shell" hidden>
+  <nav class="side" aria-label="Main">
+    <a class="brand" href="#/new"><img src="../logo.svg" alt="Pantograph" width="160" height="35"></a>
+    <a href="#/new" data-nav="new">New screen</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+    <div class="screens" id="screens"></div>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="../shared/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

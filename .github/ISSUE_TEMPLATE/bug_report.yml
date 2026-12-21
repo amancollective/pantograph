@@ -1,0 +1,33 @@
+name: Something's broken
+description: Pantograph isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Converting a screenshot
+        - The code (HTML, React, Vue, Svelte)
+        - The preview
+        - Asking for changes
+        - Running it on a server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say which framework you chose and what was wrong with the code. Attach the screenshot if you can share it. Never paste your API key. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Render, Docker, my own Mac

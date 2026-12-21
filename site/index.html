@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pantograph: screenshot to clean code</title>
+  <meta name="description" content="Pantograph turns a screenshot or mockup into readable HTML with Tailwind, and gives it to you as React, Vue or Svelte too, with a live preview and changes on request. Free, open source, uses your own AI key, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#0B1020">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Pantograph" class="logo" width="160" height="35">
+    <nav><a href="app/#demo">Try the demo</a><a href="https://github.com/amancollective/pantograph#install-it">Install</a><a href="https://github.com/amancollective/pantograph">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>From screenshot to clean code, in your framework.</h1>
+      <p>You've got a design and a blank file. Pantograph gives you the first draft: readable HTML with Tailwind, built with flex and grid, as React, Vue or Svelte if you like. See it live, ask for changes in plain words, and start from a working layout.</p>
+      <p class="cta"><a class="btn primary" href="app/#demo">Try the demo</a><a class="btn" href="https://github.com/amancollective/pantograph#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Pantograph with a screenshot of a pricing card on the left and, on the right, the React component it wrote for it, with a box underneath to ask for changes." width="1400" height="860">
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Drop in a screenshot.</b> Paste it, drag it in, or choose a file. Add a note if there's something the picture doesn't show.</li>
+        <li><b>Get the code.</b> Your AI model writes HTML with Tailwind. Pantograph cleans it up and gives it to you as HTML, React, Vue or Svelte.</li>
+        <li><b>Ask for changes.</b> "Stack the cards on phones." Each answer is a new version, and you can edit the HTML yourself too.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Code you'd write yourself</b>Real elements, flex and grid, responsive classes and alt text. Not a pile of absolutely positioned boxes.</li>
+        <li><b>Four ways out</b>HTML with Tailwind, a React component, a Vue component or a Svelte component, from the same layout. Copy it or download the file.</li>
+        <li><b>A live preview</b>At phone, tablet and full width, in a sandbox that can't run anything harmful.</li>
+        <li><b>Safe by default</b>Scripts, event handlers and javascript: links are taken out before you see the code, and Pantograph tells you when it did.</li>
+        <li><b>Your key, your server</b>It uses your own Claude or OpenAI key. Screenshots stay on your server and go only to the AI service you pick.</li>
+        <li><b>Versions</b>Every change is kept, so you can go back to an earlier one.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Pantograph is made by Aman Dudeja. To get it set up for your team, or for help turning designs into a front end, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Pantograph is open source under the MIT licence. The screens in the demo are made up. Tailwind CSS, React, Vue and Svelte belong to their owners; Pantograph isn't connected with any of them.</footer>
+</body>
+</html>
